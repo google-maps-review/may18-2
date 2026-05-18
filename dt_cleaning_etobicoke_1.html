@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DT Cleaning Etobicoke 1</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      margin: 0;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+
+    .step {
+      font-weight: bold;
+      margin: 15px 0 8px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+
+    button {
+      margin-bottom: 15px;
+      padding: 12px;
+      width: 100%;
+      border: none;
+      border-radius: 8px;
+      background: #1a73e8;
+      color: white;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    button.copied {
+      background: #34a853;
+    }
+
+    a {
+      color: #1a73e8;
+      text-decoration: none;
+      display: block;
+      margin-top: 10px;
+      word-break: break-word;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>DT Cleaning Etobicoke 1</h1>
+
+  <div class="step">Step 1</div>
+
+  <input id="textField" value="Excellent work. From front porch to back porch all looks great. The two technicians that came were both very pleasant It really was a pleasure working with this company! I would highly recommend. The office staff was exceptional. Exceeded all my expectations" readonly />
+
+  <button id="copyBtn" onclick="copyText()">Copy Text</button>
+
+  <div class="step">Step 2</div>
+
+  <a href="https://search.google.com/local/writereview?placeid=ChIJnephft9vRQARn5QzVtzjYNc" target="_blank">https://search.google.com/local/writereview?placeid=ChIJnephft9vRQARn5QzVtzjYNc</a>
+
+</div>
+
+<script>
+function copyText() {
+  const input = document.getElementById("textField");
+  const button = document.getElementById("copyBtn");
+
+  navigator.clipboard.writeText(input.value).then(() => {
+    button.innerHTML = "✔ Copied";
+    button.classList.add("copied");
+
+    setTimeout(() => {
+      button.innerHTML = "Copy Text";
+      button.classList.remove("copied");
+    }, 2000);
+  });
+}
+</script>
+
+</body>
+</html>
